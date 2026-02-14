@@ -40,7 +40,7 @@ def get_sections_by_slug(section_slug):
         return sections
 
 
-def get_sections_by_id(section_id):
+def get_section_by_id(section_id):
     with get_db() as db:
         sections = db.execute("SELECT * FROM sections WHERE id = ?", (section_id,)).fetchone()
         return sections
